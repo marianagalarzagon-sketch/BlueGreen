@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlueGreen | Huerto inteligente</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="login-screen" class="login-screen">
+    <form id="login-form" class="login-card">
+      <div class="brand login-brand"><span class="brand-icon">🌱</span><div><strong>BlueGreen</strong><small>HUERTO INTELIGENTE</small></div></div>
+      <h1>Iniciar sesión</h1>
+      <p>Ingresa con tu cuenta para administrar el huerto.</p>
+      <label>Correo electrónico<input id="login-email" type="email" required placeholder="correo@ejemplo.com"></label>
+      <label>Contraseña<input id="login-password" type="password" required placeholder="Tu contraseña"></label>
+      <button class="primary-btn full" type="submit">Ingresar</button>
+      <p id="login-message" class="form-message"></p>
+      <div class="demo-access"><strong>Accesos de demostración</strong><br>Administrador: admin@bluegreen.com / Admin123<br>Jardinero: jardinero@bluegreen.com / Jardinero123</div>
+    </form>
+  </div>
+
+  <div id="app" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-icon">🌱</span><div><strong>BlueGreen</strong><small>HUERTO INTELIGENTE</small></div></div>
+      <p class="menu-label">MENÚ PRINCIPAL</p>
+      <nav id="navigation">
+        <button class="nav active" data-view="inicio">▦ <span>Panel principal</span></button>
+        <button class="nav admin-only" data-view="usuarios">♙ <span>Usuarios</span></button>
+        <button class="nav admin-only" data-view="cultivos">♧ <span>Cultivos</span></button>
+        <button class="nav admin-only" data-view="sensores">⌁ <span>Sensores</span></button>
+        <button class="nav" data-view="riego">💧 <span>Control de riego</span></button>
+        <button class="nav" data-view="historial">◷ <span>Historial y alertas</span></button>
+        <button class="nav" data-view="perfil">⚙ <span>Mi perfil</span></button>
+      </nav>
+      <div class="sidebar-bottom"><span class="online-dot"></span> Prototipo en modo simulación</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><p class="eyebrow">SISTEMA DE RIEGO INTELIGENTE</p><h1 id="page-title">Panel principal</h1></div>
+        <div class="top-actions"><div class="user-chip"><span class="avatar">👩‍🌾</span><span id="current-user-name">Usuario</span><small id="current-user-role"></small></div><button id="logout-btn" class="secondary-btn">Cerrar sesión</button></div>
+      </header>
+      <div id="content"></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
